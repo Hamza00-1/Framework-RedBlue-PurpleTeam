@@ -1,0 +1,15 @@
+[0;32m[✓][0m Répertoires initialisés.
+
+[0;36m════════════════════════════════════════════════════════════[0m
+[0;36mMODE SCAN - AUDIT COMPLET DU SYSTÈME[0m
+[0;36m════════════════════════════════════════════════════════════[0m
+
+[0;34m[INFO][0m Exécution du module: audit_pam.sh
+[0;34m[INFO][0m Chargement du module: audit_pam
+[0;34m[INFO][0m Exécution du module: audit_ssh.sh
+[0;34m[INFO][0m Chargement du module: audit_ssh
+[0;34m[INFO][0m Exécution du module: audit_sysctl.sh
+[0;34m[INFO][0m Chargement du module: audit_sysctl
+[0;32m[✓][0m Scan terminé. Score: 100/100
+[0;34m[INFO][0m Score sauvegardé dans: /tmp/score_initial.txt
+[0;32m[✓][0m Exécution terminée avec succès!

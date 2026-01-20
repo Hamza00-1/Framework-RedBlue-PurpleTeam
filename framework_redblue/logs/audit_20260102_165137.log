@@ -1,0 +1,10 @@
+[0;32m[✓][0m Répertoires initialisés.
+
+[0;36m════════════════════════════════════════════════════════════[0m
+[0;36mMODE OFFENSIVE - SIMULATION D'ATTAQUE CONTRÔLÉE[0m
+[0;36m════════════════════════════════════════════════════════════[0m
+
+[0;34m[INFO][0m Exécution du module: arp_sniff.sh
+[0;34m[INFO][0m Chargement du module: arp_sniff
+[0;34m[INFO][0m Exécution du module: pivot_sim.sh
+[0;34m[INFO][0m Chargement du module: pivot_sim

@@ -1,0 +1,8 @@
+[0;32m[✓][0m Répertoires initialisés.
+
+[0;36m════════════════════════════════════════════════════════════[0m
+[0;36mMODE SCAN - AUDIT COMPLET DU SYSTÈME[0m
+[0;36m════════════════════════════════════════════════════════════[0m
+
+[0;34m[INFO][0m Exécution du module: audit_pam.sh
+[0;34m[INFO][0m Chargement du module: audit_pam
